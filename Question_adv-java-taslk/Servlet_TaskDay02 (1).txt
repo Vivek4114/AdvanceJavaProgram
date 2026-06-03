@@ -1,0 +1,159 @@
+TASK 1: Sum of Natural Numbers
+
+📘 Scenario
+A servlet calculates the sum of first N natural numbers.
+
+📝 Task Description
+Create a servlet that calculates the sum of first 10 natural numbers.
+
+🎯 Objective
+
+Use looping logic
+
+Perform arithmetic operations
+
+📤 Sample Output
+
+Sum of Natural Numbers
+Number: 10
+Result: 55
+
+🟢 TASK 2: Reverse a Number
+
+📘 Scenario
+A servlet reverses a given number.
+
+📝 Task Description
+Create a servlet that reverses the number 1234.
+
+🎯 Objective
+
+Use loop
+
+Use arithmetic operators
+
+📤 Sample Output
+
+Reverse Number Program
+Number: 1234
+Reversed Number: 4321
+
+🟢 TASK 3: Palindrome Number Check
+
+📘 Scenario
+A servlet checks whether a number is a palindrome.
+
+📝 Task Description
+Create a servlet that checks if 121 is a palindrome.
+
+🎯 Objective
+
+Use loop and condition
+
+Compare original and reversed number
+
+📤 Sample Output
+
+Palindrome Check
+Number: 121
+Result: Palindrome Number
+
+🟢 TASK 4: Prime Number Check
+
+📘 Scenario
+A servlet checks whether a number is prime.
+
+📝 Task Description
+Create a servlet that checks whether 17 is a prime number.
+
+🎯 Objective
+
+Use looping logic
+
+Use conditional statements
+
+📤 Sample Output
+
+Prime Number Check
+Number: 17
+Result: Prime Number
+
+🟢 TASK 5: Fibonacci Series
+
+📘 Scenario
+A servlet prints the Fibonacci series.
+
+📝 Task Description
+Create a servlet that prints the first 7 Fibonacci numbers.
+
+🎯 Objective
+
+Use loop
+
+Generate sequence output
+
+📤 Sample Output
+
+Fibonacci Series
+0 1 1 2 3 5 8
+
+🟢 TASK 6: Largest of Three Numbers
+
+📘 Scenario
+A servlet finds the largest among three numbers.
+
+📝 Task Description
+Create a servlet to find the largest among 10, 25, 15.
+
+🎯 Objective
+
+Use conditional statements
+
+📤 Sample Output
+
+Largest Number Finder
+Numbers: 10, 25, 15
+Largest Number: 25
+
+🟢 TASK 7: Count Digits in a Number
+
+📘 Scenario
+A servlet counts the number of digits.
+
+📝 Task Description
+Create a servlet that counts digits in 56789.
+
+🎯 Objective
+
+Use loop
+
+Use mathematical logic
+
+📤 Sample Output
+
+Digit Count Program
+Number: 56789
+Total Digits: 5
+
+🟢 TASK 8: Simple Calculator
+
+📘 Scenario
+A servlet performs basic arithmetic operations.
+
+📝 Task Description
+Create a servlet to add, subtract, multiply, and divide 10 and 5.
+
+🎯 Objective
+
+Use arithmetic operators
+
+Display formatted output
+
+📤 Sample Output
+
+Simple Calculator
+Addition: 15
+Subtraction: 5
+Multiplication: 50
+Division: 2
+

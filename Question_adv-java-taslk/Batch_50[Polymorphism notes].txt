@@ -1,0 +1,151 @@
+Notes for Polymorphism Execution flow 
+_________________________________________________________________________________________________________
+package com.task.day01;
+/*
+ *    Inheritance
+ *    _____________________
+ *     Why Inheritance is the "Is-a" RelationshipInheritance 
+        |- It is  known as the "is-a" relationship  because it establishes a logical, hierarchical relationship 
+ *     between the superclass (parent) and the subclass (child) where the subclass is a specialized 
+ *     type of the superclass.
+ *     
+ *     📝 The Core ConceptThe fundamental principle is tha every object of the child class is also an object of the 
+ *            parent class.
+ *            If you have a class Dog that inherits from class Animal ,
+                    |- we can say: Dog  is a   Animal.
+ *                     |-   Since a Dog is an Animal , 
+ *                           it can do everything an Animal can do 
+ *                           (like breathing, eating) and more (like barking).
+ *          
+ *               |-  If you have a class Car  that inherits from class Vehicle , 
+                       |- we can say :  Car  is a Vehicle.
+ *           
+ *           💡 AnalogyThink of it like categories:
+                =========================================================
+ *                   Superclass (Parent)          Subclass (Child)              Relationship
+ *           _____________________________|___________________________|__________________________
+ *         >          Fruit                              Apple                An Apple is a Fruit.
+ *         >          Shape                              Square               A  Square is a Shape.
+ *         >          Employee                           Manager              Manager is an Employee.
+ *            
+ *          that mean parent is same as child for a example 
+ *   
+ *   Demo Code:
+ */
+ class NaukariApp{
+	  public boolean isHiring() {
+		   return false;
+	  }
+	  public String hrEmailAndContact() {
+		   return "hr123@gmail.com ,  348231341 ";
+	  }
+	  public boolean insertResume(String resumeFile) {
+		     String result="";
+		      if(resumeFile!=null) {
+		    	   result="result uploaded!!";
+		      }
+		      else {
+		    	   result=null;
+		      }
+		      if(result!=null) {
+		    	   return true;
+		      }
+		      else {
+		    	  return false;
+		      }
+		      
+	  }
+ }
+ class Student extends NaukariApp{
+	  
+ }
+public class Program01 {
+public static void main(String[] args) {
+	   Student student1=new Student();// JVM + COMPILER
+	   student1.hrEmailAndContact();
+	   student1.isHiring();
+	   student1.insertResume(null);
+}
+}
+====================================================================================
+package com.task.day01;
+/*
+ *  What is method hiding 
+ *  |- Re defining super class static method in the child class with the child class own logic is known
+         as method hiding.
+ *  What is method overriding 
+ *  |- Re defining super class non static method in the child class with the child class own logic is 
+         known as method overriding 
+ *     
+ *     Execution Flow 
+ *     ____________________________________________________________
+ *     |- Any method either static/ non static it will search in the  current reference variable type 
+ *                    [  JVM  + COMPILER ] will together search the method 
+ *          |- compiler will check the syntax is the calling method and called 
+ *                method syntax is matched or not
+ *                 |- if the syntax is matched handover to the JVM
+ *                      |- JVM will check the method type 
+ *                          |- static  
+ *                             |- if the method is static at once execute from the  place where it is searched 
+                                    means from current  reference variable type class.
+ *                          |- non static 
+ *                             |- if the method is non static execution depend upon  current class object 
+                  |- if the method not present in the current searched place class it will go to search in 
+                      parent class if it is not availiable in the parent also then it will reach to Object class if 
+                     there also method is not present then it will through compile time error at the calling place.
+ *                         
+ *   The method which is search from the place and  execute from the same place is known as 
+ *    compile time polymorphism.
+ *    Example:-  static method [ method hiding ]
+ *    
+ *  The method which is search from the place and  not execute from the same place instead of that 
+ *   execute the child class is known as  runtime time polymophism
+ *   Example :-  non static methdo [ method overriding ]
+ *     
+ */
+class User01 extends java.lang.Object{
+	 public static void m1() {
+		  System.out.println("User01 static method");
+	 }
+	 public void m2() {
+		  System.out.println("User01 non static method");
+	 }
+	 public void m3() {
+		  System.out.println("user01 non static m3 method");
+	 }
+	 
+}
+
+class User02 extends User01{
+	 public static void m1() {
+		  System.out.println("User02 static method");
+	 }
+	 public void m2() {
+		  System.out.println("User02 non static method");
+	 }
+	 public void m4() {
+		  System.out.println("user02 non static m4 method");
+	 }
+}
+public class Program02 {
+public static void main(String[] args) {
+	// User01 u1=new User01();
+	  //u1.m1();// User01 static method
+	  //u1.m2();// User01 non static method
+	  //u1.m3();// user01 non static m3 method
+	 // u1.m4();
+
+	/* User02 u2=new User02();
+	 // u2.m1();// User02 static method
+	 // u2.m2();// User02 non static method
+	 // u2.m3();// user01 non static m3 method
+	 // u2.m4();//user02 non static m4 method*/
+	
+	User01 u1=new User02();
+	// u1.m1();// User01 static method
+	// u1.m2();//User02 non static method
+	// u1.m3();// user01 non static m3 method
+	// u1.m4();
+	
+}
+}

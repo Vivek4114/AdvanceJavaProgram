@@ -1,0 +1,14 @@
+Assignment::Write a jdbc program as follows:
+===========
+Table Name:Employee_Info.
+Table Columns:-empId,empName,empSalary,empAddress,empMailId,empPhNo.
+Note:-Create table Employee_Info from database directly and perform operations based on user choice.(Use Scanner class to take input from user)
+       1.Insert data into Employee Table.
+       2.Retrieve all Employee data.
+       3.Retrieve employee whose name stats with 'S'.
+       4.Retrieve employees whose salary between 10000 to 20000.
+       5.Update employee salary with the help of eid.
+       6.delete employee who is getting maximum salary.
+       7.delete employee whose name ends with 'a';
+       8.Exit.
+Note:Perform these operations contineously until user press 8(Exit).       

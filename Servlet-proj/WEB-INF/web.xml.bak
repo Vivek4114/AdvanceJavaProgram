@@ -1,0 +1,10 @@
+<web-app>
+		<servlet>
+				<servlet-name>hellowServlet</servlet-name>
+				<servlet-class>com.nit.HellowServlet</servlet-class>
+	 </servlet>	
+		<servlet-mapping>
+			<servlet-name>hellowServlet</servlet-name>
+			<url-pattern>/hs</url-pattern>
+		</servlet-mapping>
+	</web-app>

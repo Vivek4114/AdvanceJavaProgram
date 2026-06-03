@@ -1,0 +1,6 @@
+Two people want to use single washroom, but only one person can use the washroom as only can stay inside at a time.
+if the washroom is occupied  the other person must wait outside until it becomes free. 
+
+create a shared washroom class that maintains whether the washroom is occupied or free.
+
+

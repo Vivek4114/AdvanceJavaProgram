@@ -1,0 +1,10 @@
+ <web-app>
+	<servlet>		
+		<servlet-name>req</servlet-name>
+		<servlet-class>com.nit.html.HSRHtml</servlet-class>
+	</servlet>
+ 	<servlet-mapping>
+		<servlet-name>req</servlet-name>
+		<url-pattern>/hs</url-pattern>
+	</servlet-mapping>
+</web-app>

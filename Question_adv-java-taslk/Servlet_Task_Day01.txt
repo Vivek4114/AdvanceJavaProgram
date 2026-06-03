@@ -1,0 +1,117 @@
+TASK 1: Display Current Date and Time
+📘 Scenario
+
+A web application needs to show the current system date and time whenever a servlet is accessed.
+
+📝 Task Description
+
+Create a servlet that fetches the current system date and time and displays it in the browser.
+
+🎯 Objective
+
+Use PrintWriter to generate response
+
+Use java.util.Date for date and time
+
+📤 Sample Output
+Current Date and Time:
+Sun Dec 22 13:15:30 IST 2025
+
+🟢 TASK 2: Simple Calculator
+📘 Scenario
+
+A servlet performs a basic arithmetic operation.
+
+📝 Task Description
+
+Create a servlet that adds two fixed numbers (10 and 20) and displays the result.
+
+🎯 Objective
+
+Practice simple logic inside a servlet
+
+Display calculated output
+
+📤 Sample Output
+Calculator Result
+Number 1: 10
+Number 2: 20
+Sum: 30
+
+🟢 TASK 3: Table of a Number
+📘 Scenario
+
+A servlet displays a multiplication table.
+
+📝 Task Description
+
+Create a servlet that prints the multiplication table of number 5.
+
+🎯 Objective
+
+Use looping logic
+
+Generate repeated output
+
+📤 Sample Output
+Multiplication Table of 5
+5 x 1 = 5
+5 x 2 = 10
+5 x 3 = 15
+5 x 4 = 20
+5 x 5 = 25
+
+
+🟢 TASK 4: Check Even or Odd
+📘 Scenario
+
+A servlet determines whether a number is even or odd.
+
+📝 Task Description
+
+Create a servlet that checks whether the number 15 is even or odd.
+
+🎯 Objective
+
+Use conditional statements
+
+📤 Sample Output
+Number: 15
+Result: Odd Number
+
+🟢 TASK 5: Factorial Calculator
+📘 Scenario
+
+A servlet calculates the factorial of a number.
+
+📝 Task Description
+
+Create a servlet that calculates the factorial of 5.
+
+🎯 Objective
+
+Use looping or recursion
+
+📤 Sample Output
+Factorial Calculation
+Number: 5
+Factorial: 120
+
+
+
+🟢 TASK 6: Random Number Generator
+📘 Scenario
+
+A servlet generates a random number for display.
+
+📝 Task Description
+
+Create a servlet that generates a random number between 1 and 100.
+
+🎯 Objective
+
+Use java.util.Random
+
+📤 Sample Output
+Random Number Generated:
+47

@@ -1,0 +1,54 @@
+import java.util.Scanner;
+
+class PassWordValidation {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        String userName = sc.next();
+        String pwd = sc.next();
+
+        boolean capLetter = false;
+        boolean smallLetter = false;
+        boolean digit = false;
+        boolean symbol = false;
+
+        try {
+            if (pwd.length() >= 6) {
+
+                for (int i = 0; i < pwd.length(); i++) {
+                    char ch = pwd.charAt(i);
+
+                    if (ch >= 'A' && ch <= 'Z') {
+                        capLetter = true;
+                    } else if (ch >= 'a' && ch <= 'z') {
+                        smallLetter = true;
+                    } else if (ch >= '0' && ch <= '9') {
+                        digit = true;
+                    } else if ("@#$!*&".indexOf(ch) != -1) {
+                        symbol = true;
+                    }
+                }
+
+                if (symbol && digit && smallLetter && capLetter) {
+                    System.out.println("Username: " + userName);
+                    System.out.println("Password Set Successfully");
+
+                    for (int i = 0; i < pwd.length(); i++) {
+                        System.out.print("*");
+                    }
+                } else {
+                    throw new InvalidPasswordException();
+                }
+
+            } else {
+                throw new InvalidPasswordException();
+            }
+
+        } catch (InvalidPasswordException e) {
+            System.out.println("InvalidPasswordException : Password must contain at least one "
+                    + "capital, small, digit, and symbol");
+        }
+    }
+}
+
+class InvalidPasswordException extends Exception {}

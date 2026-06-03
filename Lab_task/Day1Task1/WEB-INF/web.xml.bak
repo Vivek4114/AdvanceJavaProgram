@@ -1,0 +1,14 @@
+  
+  <web-app>
+
+    <servlet>
+        <servlet-name>dss</servlet-name>
+        <servlet-class>com.nit.lab.Servlet1_Day1_Task1</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>dss</servlet-name>
+        <url-pattern>/dss</url-pattern>
+    </servlet-mapping>
+
+</web-app>

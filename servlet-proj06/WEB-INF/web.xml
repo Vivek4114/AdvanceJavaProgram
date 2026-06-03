@@ -1,0 +1,32 @@
+ <web-app>
+	<context-param>
+        <param-name>driver</param-name>
+        <param-value>oracle.jdbc.driver.OracleDriver</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>url</param-name>
+        <param-value>jdbc:oracle:thin:@localhost:1521:orcl</param-value>
+    </context-param>
+	
+	 <context-param>
+        <param-name>username</param-name>
+        <param-value>c##vivek</param-value>
+    </context-param>
+	
+	 <context-param>
+        <param-name>password</param-name>
+        <param-value>vivek</param-value>
+    </context-param>
+	
+    <servlet>
+        <servlet-name>print</servlet-name>
+        <servlet-class>com.nit.myServlet.PrintData</servlet-class>
+    </servlet>
+ 
+    <servlet-mapping>
+        <servlet-name>print</servlet-name>
+        <url-pattern>/pd</url-pattern>
+    </servlet-mapping>
+   
+  </web-app>

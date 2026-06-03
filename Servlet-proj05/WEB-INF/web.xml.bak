@@ -1,0 +1,49 @@
+ <web-app>
+	<context-param>
+		<param-name>institute</param-name>
+		<param-value>Naresh It</param-value>
+	</context-param>
+		
+	<context-param>
+		<param-name>address</param-name>
+		<param-value>Ameer Peth Hyd</param-value>
+	</context-param>
+	
+	<servlet>
+		<servlet-name>stuServlet<servlet-name>
+		<servlet-class>com.nit.servlet.StudentServlet</servlet-class>
+		
+		<init-param>
+			<param-name>sno</param-name>
+			<param-value>1</param-value>		
+		</init-param>
+		<init-param>
+			<param-name>sname</param-name>
+			<param-value>Vivek</param-value>		
+		</init-param>
+	</servet>
+	
+	<servlet>
+		<servlet-name>facServlet<servlet-name>
+		<servlet-class>com.nit.servlet.FacultyServlet</servlet-class>
+		
+		<init-param>
+			<param-name>fno</param-name>
+			<param-value>1</param-value>		
+		</init-param>
+		<init-param>
+			<param-name>fname</param-name>
+			<param-value>Vivek</param-value>		
+		</init-param>
+	</servet>
+	 <servlet-mapping>
+		<servlet-name>stuServlet<servlet-name>
+		<url-pattern>/ss</url-pattern>
+		
+	</servlet-mapping>
+	
+	<servlet-mapping>
+		<servlet-name>facServlet<servlet-name>
+		<url-pattern>/fs</url-pattern>
+	</servlet-mapping>
+  </web-app>

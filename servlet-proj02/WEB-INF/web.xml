@@ -1,0 +1,12 @@
+ <web-app>
+	<servlet>
+		<servlet-class>com.nit.servlet.Servlet02</servlet-class>
+		<servlet-name>ser</servlet-name>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>ser</servlet-name>
+		<url-pattern>/ms</url-pattern>
+	</servlet-mapping>
+ 
+ </web-app>

@@ -1,0 +1,11 @@
+<web-app>
+	<servlet>
+		<servlet-class>com.nit.MyHttpServlet</servlet-class>
+		<servlet-name>res</servlet-name>
+	</servlet>
+	
+	<servlet-mapping>
+		<servlet-name>res</servlet-name>
+		<url-pattern>/hs</url-pattern>
+	</servlet-mapping>
+</web-app>

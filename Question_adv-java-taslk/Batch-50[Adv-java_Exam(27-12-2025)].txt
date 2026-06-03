@@ -1,0 +1,12 @@
+Batch - 50:
+===========
+1) Write a java program to manage student records in a database. The program should present a menu allowing the user to perform the 
+following operations:
+	1) Create (Insert) a new student record.
+	2) Read (Display All) all student records.
+	3) Update an existing student record.
+	4) Delete a student record.	
+	5) Exit the application.
+Note: Use PreparedStatement interface to implement the above application.
+
+2) Write any jdbc program to demonstrate CallableStatement interface to execute stored procedure with input & output parameters.
